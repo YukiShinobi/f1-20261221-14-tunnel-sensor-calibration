@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Five minute gap between C1 and C2 in the original register">
+<rect width="840" height="220" rx="16" fill="#100b10"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#fff5e9" font-size="16">
+<text x="30" y="38" letter-spacing="2">R1   /   P1   /   10 APRIL   ·   UTC</text>
+<path stroke="#581531" stroke-width="38" d="M180 87H810M180 145H810"/>
+<path stroke="#ff416f" stroke-width="38" d="M390 87H600"/>
+<text x="30" y="93">Original</text><text x="30" y="151">Amended</text>
+<g text-anchor="middle">
+<text x="285" y="93">C1</text><text fill="#100b10" font-weight="bold" x="495" y="93">5 min gap</text>
+<text x="705" y="93">C2</text><text x="285" y="151">C1</text><text x="600" y="151">C2</text>
+<path d="M390 126v38" stroke="#fff5e9" stroke-width="2"/>
+<text x="180" y="197">09:55</text><text x="390" y="197">10:00</text><text x="600" y="197">10:05</text><text x="789" y="197">10:10</text>
+</g></g></svg>
